@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://23ke0xcss3xf"
-path="res://.godot/imported/connie_frame.png-66375fd776b806a5e97ff091a58622b7.ctex"
+uid="uid://m4a38ax7chmt"
+path="res://.godot/imported/connie_idle.png-e079d31ba20d81f2f2afb8013858297d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/connie_frame.png"
-dest_files=["res://.godot/imported/connie_frame.png-66375fd776b806a5e97ff091a58622b7.ctex"]
+source_file="res://player/connie_idle.png"
+dest_files=["res://.godot/imported/connie_idle.png-e079d31ba20d81f2f2afb8013858297d.ctex"]
 
 [params]
 
