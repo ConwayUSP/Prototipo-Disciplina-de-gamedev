@@ -6,11 +6,8 @@ const JUMP_VELOCITY = -220.0
 @export var acceleration: float = 420.0
 @export var friction: float = 700.0
 @export var mining_damage: int = 2
+@onready var _sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var _mining_component: MiningComponent = $MiningComponent
-
-# Ainda não está em uso, mas a ideia é usar para orientar o sprite
-# do player enquanto não temos animações de movimento próprias
-var facing_direction: Vector2 = Vector2.RIGHT
 
 
 func _physics_process(delta: float) -> void:
@@ -27,7 +24,10 @@ func _physics_process(delta: float) -> void:
 	if direction:
 		velocity.x += direction * delta * acceleration
 		velocity.x = clampf(velocity.x, -MAX_SPEED, MAX_SPEED)
-		facing_direction = direction * Vector2.RIGHT
+		if direction < 0.0:
+			_sprite.flip_h = true
+		elif direction > 0.0:
+			_sprite.flip_h = false
 	else:
 		velocity.x = move_toward(velocity.x, 0, delta * friction)
 
