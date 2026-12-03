@@ -7,8 +7,6 @@ extends Node2D
 @export var mining_cooldown: float = 0.25
 @export_flags_2d_physics var collision_mask: int = 1
 
-@onready var _highlight: ColorRect = $HighlightBlock
-
 var _mining_cooldown_timer: float = 0.0
 var _current_target_block: Object = null
 var _current_hit_point: Vector2 = Vector2.ZERO
@@ -16,10 +14,6 @@ var _excluded_rids: Array[RID] = []
 
 
 func _ready() -> void:
-	_highlight.top_level = true
-	_highlight.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_highlight.visible = false
-
 	if get_parent() is CollisionObject2D:
 		_excluded_rids.append(get_parent().get_rid())
 
@@ -58,21 +52,18 @@ func _update_target() -> void:
 		_clear_target()
 		return
 
-	if collider.has_method("get_highlight_rect"):
-		var rect: Rect2 = collider.get_highlight_rect(mouse_pos)
-		if not rect.has_area():
-			_clear_target()
-			return
-		_highlight.global_position = rect.position
-		_highlight.size = rect.size
-		_highlight.visible = true
-	else:
-		_highlight.visible = false
+	if _current_target_block != null and _current_target_block != collider and _current_target_block.has_method("clear_highlight"):
+		_current_target_block.clear_highlight()
+
+	if collider.has_method("set_highlight") and not collider.set_highlight(mouse_pos):
+		_clear_target()
+		return
 
 	_current_target_block = collider
 	_current_hit_point = mouse_pos
 
 
 func _clear_target() -> void:
+	if _current_target_block != null and _current_target_block.has_method("clear_highlight"):
+		_current_target_block.clear_highlight()
 	_current_target_block = null
-	_highlight.visible = false

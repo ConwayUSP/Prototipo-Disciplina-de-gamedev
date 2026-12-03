@@ -1,9 +1,8 @@
-[gd_scene load_steps=26 format=3 uid="uid://b1dohme4nr2qc"]
+[gd_scene load_steps=24 format=3 uid="uid://b1dohme4nr2qc"]
 
 [ext_resource type="Texture2D" uid="uid://m4a38ax7chmt" path="res://player/connie_idle.png" id="1_4flbx"]
 [ext_resource type="Script" uid="uid://bw5b0f8na3jkk" path="res://player/player.gd" id="1_onrkg"]
 [ext_resource type="Script" uid="uid://cvrx5vtyrk4ht" path="res://player/mining_component.gd" id="3_g1dw6"]
-[ext_resource type="Shader" uid="uid://dcjmfb3m8hn3j" path="res://player/block_highlight.gdshader" id="4_yw30f"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_onrkg"]
 atlas = ExtResource("1_4flbx")
@@ -142,13 +141,6 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_rkbax"]
 radius = 6.0
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_qjkh3"]
-shader = ExtResource("4_yw30f")
-shader_parameter/border_color = Color(0.870588, 0.721569, 0.945098, 0.286275)
-shader_parameter/fill_color = Color(0.94902, 0.760784, 0.976471, 0.117647)
-shader_parameter/border_width = 0.044
-shader_parameter/pulse_speed = 2.17
-
 [node name="Player" type="CharacterBody2D"]
 z_index = 1
 collision_layer = 32769
@@ -175,8 +167,3 @@ shape = SubResource("CircleShape2D_rkbax")
 
 [node name="MiningComponent" type="Node2D" parent="."]
 script = ExtResource("3_g1dw6")
-
-[node name="HighlightBlock" type="ColorRect" parent="MiningComponent"]
-material = SubResource("ShaderMaterial_qjkh3")
-offset_right = 40.0
-offset_bottom = 40.0

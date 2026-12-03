@@ -1,8 +1,20 @@
-[gd_scene load_steps=9 format=4 uid="uid://b2gx5vutebchc"]
+[gd_scene load_steps=12 format=4 uid="uid://b2gx5vutebchc"]
 
 [ext_resource type="Texture2D" uid="uid://dv3auov1juj2j" path="res://blocks/rocks_tileset.png" id="1_qjrye"]
+[ext_resource type="Shader" uid="uid://dcjmfb3m8hn3j" path="res://blocks/block_highlight.gdshader" id="1_txl2y"]
 [ext_resource type="Texture2D" uid="uid://dfklwtuk7v6eg" path="res://blocks/rocks_breaking_tileset.png" id="2_0f1hn"]
 [ext_resource type="Script" uid="uid://cy3aem6phf8gm" path="res://blocks/destructible_terrain.gd" id="2_5ibol"]
+[ext_resource type="PackedScene" uid="uid://c4clabk5vrtbs" path="res://blocks/BlockBreakParticles.tscn" id="4_hbllm"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hbllm"]
+shader = ExtResource("1_txl2y")
+shader_parameter/has_highlight = false
+shader_parameter/highlight_min = Vector2(0, 0)
+shader_parameter/highlight_max = Vector2(0, 0)
+shader_parameter/tint_color = Color(0.95, 0.72, 0.85, 1)
+shader_parameter/tint_strength = 0.4
+shader_parameter/brightness_boost = 0.18
+shader_parameter/pulse_speed = 3.0
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_qjrye"]
 bounce = 0.05
@@ -314,9 +326,12 @@ sources/1 = SubResource("TileSetAtlasSource_5ibol")
 
 [node name="Cave" type="TileMapLayer"]
 z_index = 1
+material = SubResource("ShaderMaterial_hbllm")
 tile_map_data = PackedByteArray("AAABAP7/AQACAAQAAAAAAP7/AQABAAQAAAD///7/AQABAAQAAAADAP//AQAEAAYAAAABAP//AQACAAYAAAAAAP//AQABAAAAAAD/////AQABAAAAAAD9////AQAAAAYAAAD+//7/AQABAAQAAAD9//7/AQAAAAQAAAADAPz/AQAEAAQAAAADAP3/AQAEAAEAAAADAP7/AQAGAAEAAAD+////AQABAAAAAAD9/wMAAQAGAAIAAAD9/wIAAQAEAAUAAAD9/wEAAQAGAAAAAAD8/wMAAQAFAAAAAAD8/wEAAQAFAAAAAAD7/wMAAQAEAAIAAAD7/wIAAQAEAAUAAAD7/wEAAQAEAAAAAAD6//7/AQAGAAIAAAD6//3/AQAGAAEAAAD6//z/AQAGAAAAAAD5//7/AQAFAAAAAAD5//z/AQAFAAIAAAD4//7/AQAFAAIAAAD4//z/AQABAAgAAAD3//7/AQAEAAIAAAD3//3/AQAEAAUAAAD3//z/AQAEAAAAAAAAAAEAAQACAAgAAAD//wEAAQAAAAgAAAD0/wUAAQAEAAIAAAD0/wQAAQAEAAUAAAD0/wMAAQAGAAEAAAD0/wIAAQAEAAUAAAD0/wEAAQAGAAEAAAD0/wAAAQAGAAEAAAD0////AQAGAAEAAAD0//7/AQAGAAEAAAD0//3/AQAGAAEAAAD0//z/AQAGAAEAAAD0//v/AQAEAAUAAAD0//r/AQAEAAQAAAAJAAUAAQAGAAIAAAAIAAUAAQABAAgAAAAHAAUAAQABAAgAAAAGAAUAAQABAAgAAAAFAAUAAQAFAAAAAAAEAAUAAQAFAAIAAAADAAUAAQAFAAAAAAACAAUAAQAFAAAAAAABAAUAAQABAAgAAAAAAAUAAQAFAAAAAAD//wUAAQAFAAAAAAD+/wUAAQABAAgAAAD9/wUAAQABAAgAAAD8/wUAAQABAAgAAAD7/wUAAQAFAAAAAAD6/wUAAQABAAgAAAD5/wUAAQAFAAIAAAD4/wUAAQAFAAAAAAD3/wUAAQABAAgAAAD2/wUAAQAFAAIAAAD1/wUAAQAFAAAAAAAJAPr/AQAEAAQAAAAJAPv/AQAGAAEAAAAJAPz/AQAEAAUAAAAJAP3/AQAEAAUAAAAJAP7/AQAGAAEAAAAJAP//AQAEAAEAAAAJAAAAAQAEAAEAAAAJAAEAAQAEAAUAAAAJAAIAAQAGAAEAAAAJAAMAAQAEAAEAAAAJAAQAAQAEAAUAAAD2/wMAAQAEAAgAAAAHAAMAAQAEAAgAAAAGAAEAAQACAAgAAAAFAAEAAQABAAgAAAAEAAEAAQAAAAgAAAAHAP//AQAEAAgAAAACAAMAAQAEAAgAAAABAAIAAQAEAAgAAAD4/wEAAQACAAYAAAD3/wAAAQAAAAQAAAD4/wAAAQACAAQAAAD3/wEAAQAAAAYAAAA=")
 tile_set = SubResource("TileSet_5ibol")
 script = ExtResource("2_5ibol")
+break_particles_scene = ExtResource("4_hbllm")
 
 [node name="CrackLayer" type="TileMapLayer" parent="."]
+use_parent_material = true
 tile_set = SubResource("TileSet_txl2y")
