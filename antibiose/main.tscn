@@ -6,7 +6,7 @@
 [node name="Node2D" type="Node2D"]
 
 [node name="Player" parent="." instance=ExtResource("1_ig7tw")]
-position = Vector2(-8, -58)
+position = Vector2(0, -32)
 
 [node name="Cave" parent="." instance=ExtResource("2_0xm2m")]
 z_index = 0
