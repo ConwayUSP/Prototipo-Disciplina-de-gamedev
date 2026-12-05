@@ -9,6 +9,7 @@
 script = ExtResource("1_0kwuh")
 type = 0
 display_name = "Seiva"
+ui_icon = ExtResource("4_4cn2o")
 textures = Array[Texture2D]([ExtResource("2_qhg5u"), ExtResource("3_bcfvp"), ExtResource("4_4cn2o")])
 placeholder_color = Color(1, 0.843137, 0, 1)
 metadata/_custom_type_script = "uid://cka3n3js4512a"

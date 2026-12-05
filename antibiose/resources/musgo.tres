@@ -9,6 +9,7 @@
 script = ExtResource("1_jvw55")
 type = 2
 display_name = "Musgo"
+ui_icon = ExtResource("2_kurfl")
 textures = Array[Texture2D]([ExtResource("2_kurfl"), ExtResource("3_nr8x7"), ExtResource("4_xph0h")])
 placeholder_color = Color(0.632889, 0.917524, 0.711164, 1)
 metadata/_custom_type_script = "uid://cka3n3js4512a"

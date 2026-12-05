@@ -9,6 +9,7 @@
 script = ExtResource("1_fk3dm")
 type = 1
 display_name = "Raiz"
+ui_icon = ExtResource("2_agg6n")
 textures = Array[Texture2D]([ExtResource("2_agg6n"), ExtResource("3_781ul"), ExtResource("4_ummyf")])
 placeholder_color = Color(0.206988, 0.514737, 0.663426, 1)
 metadata/_custom_type_script = "uid://cka3n3js4512a"

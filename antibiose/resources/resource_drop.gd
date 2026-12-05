@@ -13,6 +13,7 @@ func _ready() -> void:
 
 	# Pequeno impulso para cima ao surgir no mundo
 	linear_velocity = Vector2(randf_range(-50.0, 50.0), -125.0)
+	angular_velocity = randf_range(-30.0, 30.0)
 
 	# Evita coleta instantânea no exato frame em que o item é criado
 	await get_tree().create_timer(pickup_delay).timeout

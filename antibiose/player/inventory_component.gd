@@ -24,11 +24,6 @@ func _physics_process(_delta: float) -> void:
 func add_resource(type: ResourceItem.Type, amount: int = 1) -> void:
 	_counts[type] = _counts.get(type, 0) + amount
 	inventory_changed.emit(type, _counts[type])
-	print("Inventário -> Seivas: %d | Raízes: %d | Musgos: %d" % [
-		_counts[ResourceItem.Type.SEIVA],
-		_counts[ResourceItem.Type.RAIZ],
-		_counts[ResourceItem.Type.MUSGO],
-	])
 
 
 func get_amount(type: ResourceItem.Type) -> int:
