@@ -18,3 +18,7 @@ position = Vector2(0, -32)
 z_index = 0
 
 [node name="LootSpawner" parent="." instance=ExtResource("3_h2yge")]
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+position = Vector2(2, 0)
+color = Color(0.395493, 0.321635, 0.643449, 1)
