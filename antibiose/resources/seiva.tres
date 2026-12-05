@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ResourceItem" load_steps=5 format=3 uid="uid://85o16t4rq88j"]
+
+[ext_resource type="Script" uid="uid://cka3n3js4512a" path="res://resources/resource_item.gd" id="1_0kwuh"]
+[ext_resource type="Texture2D" uid="uid://dnvi6nomo7xtv" path="res://resources/seiva_1.png" id="2_qhg5u"]
+[ext_resource type="Texture2D" uid="uid://debxbt2kt8orn" path="res://resources/seiva_2.png" id="3_bcfvp"]
+[ext_resource type="Texture2D" uid="uid://ber6ly3qohd86" path="res://resources/seiva_3.png" id="4_4cn2o"]
+
+[resource]
+script = ExtResource("1_0kwuh")
+type = 0
+display_name = "Seiva"
+textures = Array[Texture2D]([ExtResource("2_qhg5u"), ExtResource("3_bcfvp"), ExtResource("4_4cn2o")])
+placeholder_color = Color(1, 0.843137, 0, 1)
+metadata/_custom_type_script = "uid://cka3n3js4512a"

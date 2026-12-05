@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ResourceItem" load_steps=5 format=3 uid="uid://co227t2rqpobn"]
+
+[ext_resource type="Script" uid="uid://cka3n3js4512a" path="res://resources/resource_item.gd" id="1_fk3dm"]
+[ext_resource type="Texture2D" uid="uid://cpdd2rwl8agr3" path="res://resources/raiz_1.png" id="2_agg6n"]
+[ext_resource type="Texture2D" uid="uid://bdjw13a2tsk7h" path="res://resources/raiz_2.png" id="3_781ul"]
+[ext_resource type="Texture2D" uid="uid://c0cd46phybkyq" path="res://resources/raiz_3.png" id="4_ummyf"]
+
+[resource]
+script = ExtResource("1_fk3dm")
+type = 1
+display_name = "Raiz"
+textures = Array[Texture2D]([ExtResource("2_agg6n"), ExtResource("3_781ul"), ExtResource("4_ummyf")])
+placeholder_color = Color(0.206988, 0.514737, 0.663426, 1)
+metadata/_custom_type_script = "uid://cka3n3js4512a"

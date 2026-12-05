@@ -26,6 +26,10 @@ window/stretch/mode="canvas_items"
 movie_writer/movie_file="/home/caiovb/Projects/ConwayUSP/Antibiose/antibiose/gravacao.mp4.avi"
 run/main_run_args="--rendering-driver opengl3"
 
+[layer_names]
+
+2d_physics/layer_3="Drop"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

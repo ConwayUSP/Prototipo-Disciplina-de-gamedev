@@ -1,12 +1,15 @@
-[gd_scene load_steps=3 format=3 uid="uid://cd8by4n33pe6a"]
+[gd_scene load_steps=4 format=3 uid="uid://cd8by4n33pe6a"]
 
 [ext_resource type="PackedScene" uid="uid://b1dohme4nr2qc" path="res://player/player.tscn" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://b2gx5vutebchc" path="res://blocks/Cave.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dmouu1xmok2a6" path="res://resources/_LootSpawner.tscn" id="3_h2yge"]
 
 [node name="Node2D" type="Node2D"]
 
 [node name="Player" parent="." instance=ExtResource("1_ig7tw")]
-position = Vector2(-8, -58)
+position = Vector2(0, -32)
 
 [node name="Cave" parent="." instance=ExtResource("2_0xm2m")]
 z_index = 0
+
+[node name="LootSpawner" parent="." instance=ExtResource("3_h2yge")]
