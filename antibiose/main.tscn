@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cudcj2jh78ijm" path="res://HUD/ResourceHUD.tscn" id="4_1bvp3"]
 [ext_resource type="Texture2D" uid="uid://cedq4mi1xvy22" path="res://world/paralax_bg.png" id="5_lquwl"]
 
-[node name="Node2D" type="Node2D"]
+[node name="World" type="Node2D"]
 
 [node name="ResourceHUD" parent="." node_paths=PackedStringArray("inventory") instance=ExtResource("4_1bvp3")]
 inventory = NodePath("../Player/InventoryComponent")
@@ -32,3 +32,5 @@ repeat_times = 3
 z_index = -10
 scale = Vector2(2, 2)
 texture = ExtResource("5_lquwl")
+
+[connection signal="resource_dropped" from="Cave" to="LootSpawner" method="spawn_resource_at"]

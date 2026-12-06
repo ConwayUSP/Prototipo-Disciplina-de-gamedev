@@ -1,6 +1,6 @@
 [gd_scene load_steps=7 format=3 uid="uid://dmouu1xmok2a6"]
 
-[ext_resource type="Script" uid="uid://duxt2cpoy1w5j" path="res://resources/_loot_spawner.gd" id="1_o6647"]
+[ext_resource type="Script" uid="uid://csoutduhvxjxe" path="res://resources/loot_spawner.gd" id="1_vgoax"]
 [ext_resource type="PackedScene" uid="uid://bfhc7tnhso4v1" path="res://resources/ResourceDrop.tscn" id="2_v670e"]
 [ext_resource type="Script" uid="uid://cka3n3js4512a" path="res://resources/resource_item.gd" id="3_vgoax"]
 [ext_resource type="Resource" uid="uid://85o16t4rq88j" path="res://resources/seiva.tres" id="4_uvuir"]
@@ -8,6 +8,6 @@
 [ext_resource type="Resource" uid="uid://c0tncj1wjvpye" path="res://resources/musgo.tres" id="6_m1yhy"]
 
 [node name="LootSpawner" type="Node2D"]
-script = ExtResource("1_o6647")
+script = ExtResource("1_vgoax")
 drop_scene = ExtResource("2_v670e")
 resource_pool = Array[ExtResource("3_vgoax")]([ExtResource("4_uvuir"), ExtResource("5_k5ahd"), ExtResource("6_m1yhy")])
